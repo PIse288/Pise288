@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { BarChart3, Database, FileSpreadsheet, LineChart, BrainCircuit } from "lucide-react";
+import { BarChart3, Database, FileSpreadsheet, LineChart, BrainCircuit, TrendingUp } from "lucide-react";
 
 interface CourseCardProps {
   icon: any;
@@ -63,37 +63,72 @@ export default function CourseCard({ icon: Icon, title, description, features, d
 export const courseData = [
   {
     icon: FileSpreadsheet,
-    title: "Excel数据分析",
-    description: "掌握Excel高级函数、数据透视表、Power Query等核心技能，高效处理和分析数据。",
-    features: ["高级函数与公式", "数据透视表", "Power Query数据清洗", "数据可视化", "商业案例实战"],
-    duration: "4周",
-  },
-  {
-    icon: Database,
-    title: "SQL数据库",
-    description: "从基础SQL到高级查询，掌握MySQL、PostgreSQL等主流数据库，轻松处理海量数据。",
-    features: ["SQL基础语法", "复杂查询", "数据库设计", "性能优化", "实战项目"],
-    duration: "4周",
-  },
-  {
-    icon: BarChart3,
-    title: "Python编程",
-    description: "从零开始学习Python编程，掌握NumPy、Pandas等数据分析核心库。",
-    features: ["Python基础", "NumPy数值计算", "Pandas数据处理", "数据清洗", "实战项目"],
-    duration: "6周",
+    title: "项目1：数据清洗与基础统计",
+    description: "学习使用pandas进行数据清洗、去重、异常值处理，以及基础统计分析。",
+    features: ["数据去重", "缺失值处理", "异常值剔除", "基础统计分析", "数据导出"],
+    duration: "1周",
   },
   {
     icon: LineChart,
-    title: "数据可视化",
-    description: "学习Matplotlib、Seaborn、Tableau等工具，制作专业的数据报告和可视化图表。",
-    features: ["Matplotlib绘图", "Seaborn统计可视化", "Tableau交互式图表", "数据讲故事", "作品集制作"],
-    duration: "4周",
+    title: "项目2：时间序列分析",
+    description: "掌握pandas时间格式转换、重采样，以及按周、按月聚合分析。",
+    features: ["时间格式转换", "数据重采样", "周度分析", "月度分析", "时序可视化"],
+    duration: "1周",
+  },
+  {
+    icon: Database,
+    title: "项目3：多表关联与宽表构建",
+    description: "学习pandas多表merge关联，以及通过groupby构建宽表。",
+    features: ["多表关联", "数据清洗", "分组聚合", "宽表构建", "业务指标计算"],
+    duration: "1周",
+  },
+  {
+    icon: BarChart3,
+    title: "项目4：购物车分析",
+    description: "分析购物车加购、转化、品类分布等核心指标。",
+    features: ["加购行为分析", "转化率计算", "品类分布", "可视化分析", "业务洞察"],
+    duration: "1周",
   },
   {
     icon: BrainCircuit,
-    title: "机器学习入门",
-    description: "了解机器学习基础概念，掌握Scikit-learn库，完成完整的机器学习项目。",
-    features: ["机器学习基础", "Scikit-learn", "监督学习", "模型评估", "实战项目"],
-    duration: "6周",
+    title: "项目5：特征工程与相关性分析",
+    description: "学习特征构造、数据标准化，以及特征相关性分析。",
+    features: ["特征构造", "数据标准化", "相关性分析", "热力图可视化", "特征选择"],
+    duration: "1周",
+  },
+  {
+    icon: TrendingUp,
+    title: "项目6：RFM用户价值分群",
+    description: "使用RFM模型和K-Means聚类进行用户价值分群。",
+    features: ["RFM模型构建", "数据标准化", "K-Means聚类", "手肘法确定K值", "用户分群分析"],
+    duration: "1周",
+  },
+  {
+    icon: Database,
+    title: "项目7：购物车商品搭配聚类",
+    description: "通过K-Means聚类分析购物车商品搭配规律。",
+    features: ["透视矩阵构建", "数据标准化", "K-Means聚类", "偏好分析", "可视化展示"],
+    duration: "1周",
+  },
+  {
+    icon: BrainCircuit,
+    title: "项目8：监督分类建模",
+    description: "使用逻辑回归模型预测用户分群。",
+    features: ["数据标准化", "逻辑回归", "模型训练", "特征重要性分析", "模型评估"],
+    duration: "1周",
+  },
+  {
+    icon: FileSpreadsheet,
+    title: "项目9：全流程自动化分析",
+    description: "封装函数实现一键运行整套分析流程。",
+    features: ["函数封装", "自动化分析", "图表导出", "数据导出", "报告生成"],
+    duration: "1周",
+  },
+  {
+    icon: BarChart3,
+    title: "项目10：全流程闭环分析",
+    description: "整合所有项目，构建完整的电商数据分析闭环。",
+    features: ["数据整合", "深度清洗", "多维度分析", "全景可视化", "业务结论输出"],
+    duration: "1周",
   },
 ];

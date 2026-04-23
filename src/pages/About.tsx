@@ -5,23 +5,23 @@ export default function About() {
   const successStories = [
     {
       name: "张明",
-      role: "数据分析师",
+      role: "Python数据分析师",
       company: "腾讯",
-      story: "从传统行业转型到数据分析，通过6个月的系统学习，成功入职腾讯。",
+      story: "从传统行业转型到数据分析，通过3个月的Python实战训练，成功入职腾讯。",
       avatar: "https://i.pravatar.cc/150?img=1",
     },
     {
       name: "李红",
       role: "商业分析师",
       company: "阿里巴巴",
-      story: "作为产品经理，通过学习数据分析技能，成功转型为商业分析师。",
+      story: "作为产品经理，通过学习Python数据分析技能，成功转型为商业分析师。",
       avatar: "https://i.pravatar.cc/150?img=2",
     },
     {
       name: "王强",
       role: "数据科学家",
       company: "字节跳动",
-      story: "从零基础开始学习，通过实战项目积累经验，现在在字节跳动工作。",
+      story: "从零基础开始学习Python，通过10个实战项目积累经验，现在在字节跳动工作。",
       avatar: "https://i.pravatar.cc/150?img=3",
     },
   ];
@@ -36,20 +36,20 @@ export default function About() {
   const teamMembers = [
     {
       name: "陈老师",
-      role: "创始人 & CEO",
-      bio: "前阿里巴巴数据部门负责人，15年数据分析经验，致力于推动数据教育普及。",
+      role: "创始人 & Python数据分析专家",
+      bio: "前阿里巴巴数据部门负责人，15年数据分析经验，精通Python数据分析和机器学习。",
       avatar: "https://i.pravatar.cc/150?img=7",
     },
     {
       name: "刘老师",
       role: "教学总监",
-      bio: "前腾讯数据分析师，拥有丰富的教学经验，累计帮助1000+学员成功就业。",
+      bio: "前腾讯数据分析师，拥有丰富的Python教学经验，累计帮助1000+学员成功就业。",
       avatar: "https://i.pravatar.cc/150?img=8",
     },
     {
       name: "赵老师",
       role: "课程研发",
-      bio: "前字节跳动数据科学家，专注于数据分析课程研发，打造高质量学习内容。",
+      bio: "前字节跳动数据科学家，专注于Python数据分析课程研发，打造实战型学习内容。",
       avatar: "https://i.pravatar.cc/150?img=9",
     },
   ];
@@ -60,10 +60,10 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-              关于我们
+              关于Python数据分析实战训练营
             </h1>
             <p className="text-xl text-primary-200 max-w-3xl mx-auto">
-              致力于帮助更多人掌握数据分析技能，开启数据驱动的职业生涯
+              专注于Python数据分析实战培训，通过10个真实项目，3个月快速掌握数据分析核心技能
             </p>
           </div>
         </div>
@@ -77,24 +77,26 @@ export default function About() {
                 我们的使命
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                我们相信，数据分析能力将成为未来职场的核心竞争力。我们的使命是让更多人能够系统地学习数据分析技能，开启数据驱动的职业生涯。
+                我们相信，Python数据分析能力将成为未来职场的核心竞争力。我们的使命是让更多人能够通过实战项目快速掌握Python数据分析技能，开启数据驱动的职业生涯。
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                通过我们的课程，学员不仅能够掌握Excel、SQL、Python等工具，更能够建立数据思维，学会用数据解决实际问题。
+                通过我们的10个实战项目，学员不仅能够掌握pandas、numpy、matplotlib等核心库，更能够建立数据思维，学会用数据解决实际业务问题。
               </p>
 
               <div className="space-y-4">
-                {[
-                  "系统化的课程体系",
-                  "实战导向的教学方法",
-                  "1对1的导师指导",
-                  "完善的就业服务",
-                ].map((item, index) => (
-                  <div key={index} className="flex items-center space-x-3">
-                    <CheckCircle2 className="h-6 w-6 text-accent-500 flex-shrink-0" />
-                    <span className="text-gray-700">{item}</span>
-                  </div>
-                ))}
+                {
+                  [
+                    "10个真实实战项目",
+                    "Python数据分析全流程",
+                    "1对1的导师指导",
+                    "完善的就业服务",
+                  ].map((item, index) => (
+                    <div key={index} className="flex items-center space-x-3">
+                      <CheckCircle2 className="h-6 w-6 text-accent-500 flex-shrink-0" />
+                      <span className="text-gray-700">{item}</span>
+                    </div>
+                  ))
+                }
               </div>
             </div>
 

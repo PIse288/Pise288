@@ -38,31 +38,73 @@ function TimelineItem({ phase, title, description, duration, icon: Icon }: Timel
 export default function Timeline() {
   const timelineItems = [
     {
-      phase: "第一阶段",
-      title: "基础技能入门",
-      description: "从Excel和SQL开始，掌握数据分析的基础工具和思维方式，学习数据清洗、数据处理和基础统计分析。",
-      duration: "8周",
+      phase: "第1周",
+      title: "项目1：数据清洗与基础统计",
+      description: "学习使用pandas进行数据清洗、去重、异常值处理，以及基础统计分析。",
+      duration: "1周",
       icon: CheckCircle2,
     },
     {
-      phase: "第二阶段",
-      title: "Python编程与数据处理",
-      description: "深入学习Python编程，掌握NumPy、Pandas等核心库，能够高效处理和分析大规模数据集。",
-      duration: "6周",
+      phase: "第2周",
+      title: "项目2：时间序列分析",
+      description: "掌握pandas时间格式转换、重采样，以及按周、按月聚合分析。",
+      duration: "1周",
       icon: CheckCircle2,
     },
     {
-      phase: "第三阶段",
-      title: "数据可视化与故事讲述",
-      description: "学习使用Matplotlib、Seaborn、Tableau等工具制作专业的数据可视化，掌握数据讲故事的技巧。",
-      duration: "4周",
+      phase: "第3周",
+      title: "项目3：多表关联与宽表构建",
+      description: "学习pandas多表merge关联，以及通过groupby构建宽表。",
+      duration: "1周",
       icon: CheckCircle2,
     },
     {
-      phase: "第四阶段",
-      title: "机器学习与实战项目",
-      description: "学习机器学习基础算法，完成2-3个真实企业项目，积累实战经验，打造专业作品集。",
-      duration: "6周",
+      phase: "第4周",
+      title: "项目4：购物车分析",
+      description: "分析购物车加购、转化、品类分布等核心指标。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第5周",
+      title: "项目5：特征工程与相关性分析",
+      description: "学习特征构造、数据标准化，以及特征相关性分析。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第6周",
+      title: "项目6：RFM用户价值分群",
+      description: "使用RFM模型和K-Means聚类进行用户价值分群。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第7周",
+      title: "项目7：购物车商品搭配聚类",
+      description: "通过K-Means聚类分析购物车商品搭配规律。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第8周",
+      title: "项目8：监督分类建模",
+      description: "使用逻辑回归模型预测用户分群。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第9周",
+      title: "项目9：全流程自动化分析",
+      description: "封装函数实现一键运行整套分析流程。",
+      duration: "1周",
+      icon: CheckCircle2,
+    },
+    {
+      phase: "第10周",
+      title: "项目10：全流程闭环分析",
+      description: "整合所有项目，构建完整的电商数据分析闭环。",
+      duration: "1周",
       icon: CheckCircle2,
     },
   ];
@@ -75,7 +117,7 @@ export default function Timeline() {
             学习路径
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-            系统的6个月学习计划，从零基础到数据分析师
+            3个月10个项目，从零基础到Python数据分析专家
           </p>
         </div>
 
@@ -91,7 +133,7 @@ export default function Timeline() {
           <div className="inline-flex items-center space-x-2 px-6 py-3 bg-accent-50 rounded-xl border border-accent-200">
             <CheckCircle2 className="h-5 w-5 text-accent-600" />
             <span className="text-accent-700 font-medium">
-              总时长：6个月，每周10-15小时学习时间
+              总时长：3个月，每周10-15小时学习时间
             </span>
           </div>
         </div>

@@ -1,12 +1,12 @@
 import { Link } from "react-router-dom";
-import { BarChart3, Users, TrendingUp, Award } from "lucide-react";
+import { BarChart3, Code, Database, BrainCircuit, TrendingUp } from "lucide-react";
 
 export default function Hero() {
   const features = [
-    { icon: BarChart3, title: "专业课程", desc: "系统学习数据分析核心技能" },
-    { icon: Users, title: "小班教学", desc: "1对1导师指导，关注每位学员" },
-    { icon: TrendingUp, title: "实战项目", desc: "真实企业案例，积累项目经验" },
-    { icon: Award, title: "就业保障", desc: "简历优化、面试辅导、推荐工作" },
+    { icon: Code, title: "Python实战", desc: "10个真实项目，边学边练" },
+    { icon: Database, title: "数据分析", desc: "掌握pandas、numpy核心技能" },
+    { icon: BrainCircuit, title: "机器学习", desc: "K-Means聚类与分类建模" },
+    { icon: TrendingUp, title: "业务洞察", desc: "从数据到决策的完整流程" },
   ];
 
   return (
@@ -20,7 +20,7 @@ export default function Hero() {
           <div className="space-y-8 animate-slide-up">
             <div className="inline-flex items-center px-4 py-2 bg-accent-50 border border-accent-200 rounded-full">
               <span className="text-accent-700 font-medium text-sm">
-                🚀 2024年春季班正在招生中
+                🚀 Python数据分析实战训练营
               </span>
             </div>
 
@@ -30,8 +30,8 @@ export default function Hero() {
                 <span className="text-primary-800"> 数据分析师</span>
               </h1>
               <p className="mt-6 text-xl text-gray-600 leading-relaxed">
-                系统学习Python、SQL、Excel数据分析、数据可视化、机器学习，
-                6个月成为合格的数据分析师
+                通过10个实战项目，系统学习Python数据分析、数据清洗、可视化、
+                机器学习等核心技能，3个月成为实战型数据分析师
               </p>
             </div>
 
@@ -40,13 +40,13 @@ export default function Hero() {
                 to="/courses"
                 className="inline-flex items-center justify-center px-8 py-4 bg-primary-800 hover:bg-primary-900 text-white text-lg font-semibold rounded-xl transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
               >
-                查看课程详情
+                查看项目详情
               </Link>
               <Link
                 to="/about"
                 className="inline-flex items-center justify-center px-8 py-4 bg-white hover:bg-gray-50 text-primary-800 text-lg font-semibold rounded-xl border-2 border-primary-800 transition-all duration-300 hover:shadow-lg"
               >
-                了解我们
+                了解课程
               </Link>
             </div>
 
@@ -72,11 +72,11 @@ export default function Hero() {
             <div className="relative bg-white rounded-3xl shadow-2xl p-8 border border-gray-100">
               <div className="aspect-square bg-gradient-to-br from-primary-100 to-accent-100 rounded-2xl flex items-center justify-center overflow-hidden">
                 <div className="text-center">
-                  <BarChart3 className="h-24 w-24 text-primary-700 mx-auto mb-4" />
+                  <Code className="h-24 w-24 text-primary-700 mx-auto mb-4" />
                   <p className="text-2xl font-display font-bold text-primary-800">
-                    数据分析训练营
+                    Python数据分析
                   </p>
-                  <p className="text-gray-600 mt-2">让数据说话，用数据决策</p>
+                  <p className="text-gray-600 mt-2">10个实战项目，0基础入门</p>
                 </div>
               </div>
 
@@ -88,8 +88,8 @@ export default function Hero() {
                     ))}
                   </div>
                   <div>
-                    <p className="font-bold text-gray-900">500+</p>
-                    <p className="text-xs text-gray-500">学员已毕业</p>
+                    <p className="font-bold text-gray-900">10+</p>
+                    <p className="text-xs text-gray-500">实战项目</p>
                   </div>
                 </div>
               </div>
@@ -97,11 +97,11 @@ export default function Hero() {
               <div className="absolute -bottom-6 -left-6 bg-white rounded-2xl shadow-xl p-4 border border-gray-100">
                 <div className="flex items-center space-x-2">
                   <div className="p-2 bg-accent-100 rounded-lg">
-                    <Award className="h-6 w-6 text-accent-600" />
+                    <BarChart3 className="h-6 w-6 text-accent-600" />
                   </div>
                   <div>
-                    <p className="font-bold text-gray-900">95%</p>
-                    <p className="text-xs text-gray-500">就业率</p>
+                    <p className="font-bold text-gray-900">3个月</p>
+                    <p className="text-xs text-gray-500">快速掌握</p>
                   </div>
                 </div>
               </div>

@@ -1,33 +1,34 @@
 import { Link } from "react-router-dom";
 import Timeline from "@/components/Timeline";
 import CourseCard, { courseData } from "@/components/CourseCard";
-import { CheckCircle2, Users, Award, Clock, DollarSign, BookOpen } from "lucide-react";
+import { CheckCircle2, Users, Award, Clock, DollarSign, BookOpen, Code, BrainCircuit, BarChart3 } from "lucide-react";
 
 export default function Courses() {
   const pricingPlans = [
     {
       name: "基础班",
-      price: "¥4,999",
-      period: "6个月",
+      price: "¥3,999",
+      period: "3个月",
       features: [
-        "完整视频课程",
+        "10个实战项目视频",
         "在线答疑",
         "学习社群",
-        "课程资料下载",
+        "代码资料下载",
+        "项目指导",
       ],
       popular: false,
     },
     {
       name: "就业班",
-      price: "¥9,999",
-      period: "6个月",
+      price: "¥6,999",
+      period: "3个月",
       features: [
-        "完整视频课程",
+        "10个实战项目视频",
         "1对1导师指导",
         "就业推荐服务",
         "简历优化",
         "模拟面试",
-        "实战项目",
+        "作品集指导",
         "终身学习权限",
       ],
       popular: true,
@@ -64,10 +65,10 @@ export default function Courses() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6">
-              课程详情
+              Python数据分析实战训练营
             </h1>
             <p className="text-xl text-primary-200 max-w-3xl mx-auto">
-              系统的6个月学习计划，全面覆盖数据分析所需技能，助力你开启数据职业之路
+              10个实战项目，3个月系统学习，从零基础到数据分析师的完整路径
             </p>
           </div>
         </div>
@@ -77,10 +78,10 @@ export default function Courses() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-display font-bold text-gray-900 mb-4">
-              课程模块
+              10个实战项目
             </h2>
             <p className="text-xl text-gray-600 max-w-2xl mx-auto">
-              5大核心模块，循序渐进，从基础到进阶
+              从数据清洗到机器学习，全面覆盖数据分析核心技能
             </p>
           </div>
 
@@ -97,25 +98,27 @@ export default function Courses() {
       <section className="py-20 lg:py-24 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { icon: CheckCircle2, title: "实战项目", desc: "3个真实企业项目" },
-              { icon: Users, title: "1对1指导", desc: "专属导师全程陪伴" },
-              { icon: Award, title: "就业推荐", desc: "简历优化+面试辅导" },
-              { icon: BookOpen, title: "终身学习", desc: "课程永久更新" },
-            ].map((item, index) => {
-              const Icon = item.icon;
-              return (
-                <div key={index} className="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
-                  <div className="flex justify-center mb-4">
-                    <div className="p-4 bg-accent-100 rounded-xl">
-                      <Icon className="h-8 w-8 text-accent-600" />
+            {
+              [
+                { icon: CheckCircle2, title: "10个实战项目", desc: "涵盖数据分析全流程" },
+                { icon: Code, title: "Python实战", desc: "掌握pandas、numpy等核心库" },
+                { icon: BrainCircuit, title: "机器学习", desc: "K-Means聚类与分类建模" },
+                { icon: BarChart3, title: "数据可视化", desc: "Matplotlib、Seaborn实战" },
+              ].map((item, index) => {
+                const Icon = item.icon;
+                return (
+                  <div key={index} className="bg-white rounded-2xl p-8 text-center shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <div className="flex justify-center mb-4">
+                      <div className="p-4 bg-accent-100 rounded-xl">
+                        <Icon className="h-8 w-8 text-accent-600" />
+                      </div>
                     </div>
+                    <h3 className="text-lg font-bold text-gray-900 mb-2">{item.title}</h3>
+                    <p className="text-gray-600">{item.desc}</p>
                   </div>
-                  <h3 className="text-lg font-bold text-gray-900 mb-2">{item.title}</h3>
-                  <p className="text-gray-600">{item.desc}</p>
-                </div>
-              );
-            })}
+                );
+              })
+            }
           </div>
         </div>
       </section>
@@ -212,17 +215,17 @@ export default function Courses() {
       <section className="py-20 lg:py-24 bg-gradient-to-br from-primary-900 to-primary-800">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-display font-bold text-white mb-6">
-            准备好开启数据职业之路了吗？
+            准备好成为Python数据分析专家了吗？
           </h2>
           <p className="text-xl text-primary-200 mb-10 max-w-2xl mx-auto">
-            加入我们的数据分析训练营，与500+学员一起成长
+            加入我们的Python数据分析实战训练营，通过10个真实项目，3个月快速掌握数据分析核心技能
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/about"
               className="px-8 py-4 bg-accent-500 hover:bg-accent-600 text-white text-lg font-semibold rounded-xl transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
             >
-              联系我们
+              立即报名
             </Link>
             <Link
               to="/"
